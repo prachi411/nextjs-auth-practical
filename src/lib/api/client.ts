@@ -1,4 +1,4 @@
-import { env } from "@/app/lib/env";
+import { env } from "@/lib/env";
 import { ApiError } from "./errors";
 
 type ApiRequestOptions = Omit<RequestInit, "body"> & {
